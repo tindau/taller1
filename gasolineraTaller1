@@ -1,0 +1,13 @@
+tipo:ACPM:18600:200.0
+tipo:Extra:21300:250.0
+tipo:Corriente:14500:500.0
+tipo:Gas Natural:11800:100.0
+surtidor:Perensejo:ACPM:0.0:Extra:0.0:Corriente:0.0:Gas Natural:0.0
+surtidor:Mateo:ACPM:0.0:Extra:0.0:Corriente:0.0:Gas Natural:0.0
+surtidor:Mateo:ACPM:0.0:Extra:0.0:Corriente:0.0:Gas Natural:0.0
+surtidor:Pepito:ACPM:0.0:Extra:0.0:Corriente:0.0:Gas Natural:0.0
+empleado:Perensejo:0
+empleado:Mateo:0
+empleado:Juan:0
+empleado:Daniel:0
+empleado:Pepito:0
